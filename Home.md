@@ -1,1 +1,5 @@
-Welcome to the 5000px wiki!
+Welcome to the 588px wiki!
+
+# 588px Design Documents
+*  [MVP List](https://github.com/estanob/fsp/wiki/MVP-List)
+* [Schema](https://github.com/estanob/fsp/wiki/Schema)
