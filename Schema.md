@@ -19,6 +19,7 @@
 | updated_at  | datetime | not null |
 | gallery_id | integer | not null |
 * `uploader_id` references `users`
+* `gallery_id` references `galleries`
 * index on `uploader_id`
 
 # galleries
