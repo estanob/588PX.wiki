@@ -41,3 +41,12 @@
 | picture_id | integer | not null, indexed |
 * `liker_id` references `users`
 * `picture_id` references `pictures`
+
+# follows
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| follower_id | integer | not null, indexed |
+| followee_id | integer | not null, indexed |
+* `follower_id` and `followee_id` refer to `users`
+* index on `follower_id` and `followee_id`
