@@ -27,10 +27,10 @@
 |---|---|---|
 | id  | integer  | not null, primary key  |
 | title | string | not null |
-| uploader_id | integer| not null, indexed |
+| creator_id | integer| not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* `uploader_id` references `users`
+* `creator_id` references `users`
 
 
 # likes
