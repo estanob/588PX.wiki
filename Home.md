@@ -1,5 +1,4 @@
-Welcome to the 588px wiki!
-588px is a social media platform that allows users to share their photos with the world! Give your photos a geo tag and keywords to increase exposure to other users and increase your pulse. Track your progress as a photographer with our data insights and build your photography portfolio with us.
+Welcome to the 588px wiki!  588px is a social media platform that allows users to share their photos with the world! Give your photos a geo tag and keywords to increase exposure to other users and increase your pulse. Track your progress as a photographer with our data insights and build your photography portfolio with us.
 
 # 588px Design Documents
 *  [MVP List](https://github.com/estanob/fsp/wiki/MVP-List)
