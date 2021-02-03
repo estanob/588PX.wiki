@@ -19,7 +19,7 @@
         username: 'rick901',
         email: 'rick9@aa.io',
         profilePhoto: http://url.com
-      },
+      }
     },
     photos: {
       1: {
@@ -69,7 +69,7 @@
         location: 'Loboc, Bohol, Philippines',
         uploaderId: 103,
         galleryId: 3
-      },
+      }
     },
     galleries: {
       1: {
@@ -86,9 +86,51 @@
         id: 3,
         title: 'Better in the Philippines'
         creatorId: 103
-      },
+      }
     }
   },
+  follows: {
+    1: {
+      id: 1,
+      followerId: 101,
+      followeeId: 102
+    },
+    2: {
+      id: 2,
+      followerId: 102,
+      followeeId: 101
+    },
+    3: {
+      id: 3,
+      followerId: 103,
+      followeeId: 101
+    },
+    4: {
+      id: 4,
+      followerId: 103,
+      followeeId: 102
+    }
+  }
+  likes: {
+    1: {
+      id: 1,
+      likerId: 102,
+      pictureId: 3
+    },
+    2: {
+      id: 2,
+      likerId: 102,
+      pictureId: 4
+    },
+    3: {
+      id: 3,
+      likerId: 101,
+      pictureId: 2
+    }
+  }
+  comments: {
+    
+  }
   ui: {
     loading: true/false,
     modal: true/false
