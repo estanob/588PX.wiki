@@ -30,13 +30,63 @@
         uploaderId: 102,
         galleryId: 1
       },
+      2: {
+        id: 2,
+        title: 'Lively Shopping District'
+        body: 'Best area to shop in Taiwan, can buy many things',
+        location: 'Hsi Men Ting, Taipei, TaiWan',
+        uploaderId: 102,
+        galleryId: 1
+      },
+      3: {
+        id: 3,
+        title: 'Beautiful beach in Okinawa'
+        body: 'Water so clear you can see your feet in the sand',
+        location: 'Yonehara Beach, Ishigaki City, Okinawa Prefecture, Japan',
+        uploaderId: 101,
+        galleryId: 2
+      },
+      4: {
+        id: 4,
+        title: 'Castle'
+        body: 'Majestic castle in Okinawa',
+        location: 'Naha City, Okinawa Prefecture, Japan',
+        uploaderId: 101,
+        galleryId: 2
+      },
+      5: {
+        id: 5,
+        title: 'Chocolate Hills'
+        body: 'Look! It's hills that look like Chocolate!!!',
+        location: 'Carmen, Bohol, Philippines',
+        uploaderId: 103,
+        galleryId: 3
+      },
+      6: {
+        id: 6,
+        title: 'Cruz Daku'
+        body: 'Hike up the hill to see this giant cross',
+        location: 'Loboc, Bohol, Philippines',
+        uploaderId: 103,
+        galleryId: 3
+      },
     },
     galleries: {
       1: {
         id: 1,
         title: 'TaiWan Trip'
         creatorId: 102
-      }
+      },
+      2: {
+        id: 2,
+        title: 'Okinawa Travel'
+        creatorId: 101
+      },
+      3: {
+        id: 3,
+        title: 'Better in the Philippines'
+        creatorId: 103
+      },
     }
   },
   ui: {
