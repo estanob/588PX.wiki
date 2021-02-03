@@ -4,7 +4,7 @@ Welcome to the 588px wiki!
 <br/>
 Give your photos a geo tag and keywords to increase exposure to other users and increase your pulse. 
 <br/>
-Track your progress as a photographer with our data insights and build your photography portfolio with us.
+Build your photography portfolio with us and track your professional progress with our data insights.
 
 # 588px Design Documents
 *  [MVP List](https://github.com/estanob/fsp/wiki/MVP-List)
