@@ -8,7 +8,7 @@
 * `POST/api/session` - log-in user
 * `DELETE/api/session` - log-out user
 ### `pictures`
-* `GET/api/pictures` - get pictures
+* `GET/api/pictures` - return relevant pictures (filtered by `data`/`params`
 * `GET/api/pictures/:id` - return picture
 * `POST/api/pictures` - creates a picture post
 * `PATCH/api/pictures/:id` - edit a picture post
