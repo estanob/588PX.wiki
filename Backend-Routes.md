@@ -7,9 +7,12 @@
 ### `session`
 * `POST/api/session` - log-in user
 * `DELETE/api/session` - log-out user
-### `picture`
+### `pictures`
 * `GET/api/pictures` - get pictures
 * `GET/api/pictures/:id` - return picture
 * `POST/api/pictures` - creates a picture post
 * `PATCH/api/pictures/:id` - edit a picture post
 * `DELETE/api/chirps/:id` - delete a picture
+### `likes`
+* `POST/api/likes` - like a picture
+* `DELETE/api/likes/:id` - unlike a picture
