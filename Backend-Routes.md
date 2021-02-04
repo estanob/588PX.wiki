@@ -2,11 +2,11 @@
 * `GET/` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET/api/users/:usersId` - show user information (number of posts, galleries, followers list, following list, stats)
+* `GET/api/users/:usersId` - display user information (number of posts, galleries, followers list, following list, stats)
 * `POST/api/users` - sign-up page
 ### `session`
-* `POST/api/session` - log-in user
-* `DELETE/api/session` - log-out user
+* `POST/api/session` - log-in
+* `DELETE/api/session` - log-out
 ### `pictures`
 * `GET/api/pictures` - return relevant pictures (filtered by `data`/`params`)
 * `GET/api/pictures/:id` - return picture
