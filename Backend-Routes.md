@@ -2,7 +2,7 @@
 * `GET/` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET/api/users/:usersId` - display user information (number of posts, galleries, followers list, following list, stats)
+* `GET/api/users/:users_id` - display user information (number of posts, galleries, followers list, following list, stats)
 * `POST/api/users` - sign-up page
 ### `session`
 * `POST/api/session` - log-in
@@ -22,3 +22,6 @@
 ### `likes`
 * `POST/api/likes` - like a picture
 * `DELETE/api/likes/:id` - unlike a picture
+### `follows`
+* `POST/api/follows` - follow another user
+* `DELETE/api/follows/:id` - unfollow a user
