@@ -28,7 +28,7 @@
         body: 'Beautiful lake in central TaiWan',
         location: 'Nantou County, TaiWan',
         uploaderId: 102,
-        galleryId: 1
+        imageUrl: http://url.com
       },
       2: {
         id: 2,
@@ -36,7 +36,7 @@
         body: 'Best area to shop in Taiwan, can buy many things',
         location: 'Hsi Men Ting, Taipei, TaiWan',
         uploaderId: 102,
-        galleryId: 1
+        imageUrl: http://url.com
       },
       3: {
         id: 3,
@@ -44,7 +44,7 @@
         body: 'Water so clear you can see your feet in the sand',
         location: 'Yonehara Beach, Ishigaki City, Okinawa Prefecture, Japan',
         uploaderId: 101,
-        galleryId: 2
+        imageUrl: http://url.com
       },
       4: {
         id: 4,
@@ -52,7 +52,7 @@
         body: 'Majestic castle in Okinawa',
         location: 'Naha City, Okinawa Prefecture, Japan',
         uploaderId: 101,
-        galleryId: 2
+        imageUrl: http://url.com
       },
       5: {
         id: 5,
@@ -60,7 +60,7 @@
         body: 'Look! It's hills that look like Chocolate!!!',
         location: 'Carmen, Bohol, Philippines',
         uploaderId: 103,
-        galleryId: 3
+        imageUrl: http://url.com
       },
       6: {
         id: 6,
@@ -68,7 +68,7 @@
         body: 'Hike up the hill to see this giant cross',
         location: 'Loboc, Bohol, Philippines',
         uploaderId: 103,
-        galleryId: 3
+        imageUrl: http://url.com
       }
     },
     galleries: {
@@ -87,6 +87,38 @@
         title: 'Better in the Philippines'
         creatorId: 103
       }
+    }
+  },
+  picturesInGalleries: {
+    1: {
+      id: 1,
+      photoId: 1,
+      galleryId: 1
+    },
+    2: {
+      id: 2,
+      photoId: 2,
+      galleryId: 1      
+    },
+    3: {
+      id: 3,
+      photoId: 3,
+      galleryId: 2
+    },
+    4: {
+      id: 4,
+      photoId: 4,
+      galleryId: 2
+    },
+    5: {
+      id: 5,
+      photoId: 5,
+      galleryId: 3
+    },
+    6: {
+      id: 6,
+      photoId: 6,
+      galleryId: 3
     }
   },
   follows: {
@@ -110,7 +142,7 @@
       followerId: 103,
       followeeId: 102
     }
-  }
+  },
   likes: {
     1: {
       id: 1,
@@ -127,7 +159,7 @@
       likerId: 101,
       pictureId: 2
     }
-  }
+  },
   ui: {
     loading: true/false,
     modal: true/false
