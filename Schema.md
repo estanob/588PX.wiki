@@ -1,4 +1,4 @@
-# `users`
+## `users`
 |  column name | data type | details |
 |---|---|---|
 | `id` | integer  | not null, primary key  |
@@ -9,20 +9,18 @@
 | `updated_at`  | datetime | not null |
 * index on `email, session_token, unique: true`
 
-# `pictures`
+## `pictures`
 |  column name | data type | details |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
 | `location` | string | not null |
 | `uploader_id` | integer | not null, indexed, foreign key |
-| `gallery_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `uploader_id` references `users`
-* `gallery_id` references `galleries`
 * index on `uploader_id`
 
-# `galleries`
+## `galleries`
 | column name | data type | details |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
@@ -32,8 +30,18 @@
 | `updated_at` | datetime | not null |
 * `creator_id` references `users`
 
+## `pictures_to_galleries`
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| picture_id | integer | not null, indexed, foreign_key |
+| gallery_id | integer | not null, indexed, foreign_key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `picture_id` references `pictures`
+* `gallery_id` references `galleries`
 
-# `likes`
+## `likes`
 |  column name | data type | details |
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
@@ -44,7 +52,7 @@
 * `liker_id` references `users`
 * `picture_id` references `pictures`
 
-# `follows`
+## `follows`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
