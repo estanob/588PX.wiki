@@ -1,1 +1,19 @@
-#todo
++ `/`
+  * `Home Page`
++ `/login`
+  * `SessionForm`
++ `/signup`
+  * `SessionForm`
++ `/feed`
+  * `PictureIndex`
+    * `PictureIndexItem`
++ `/users/:userId`
+  * `ProfileComponent`
+  * `PictureIndex`
+    * `PictureIndexItem`
++ `/pictures/new`
+  * `PictureForm`
++ `/pictures/:pictureId`
+  * `PictureShow`
++ `/pictures/:pictureId/edit`
+  * `PictureForm`
