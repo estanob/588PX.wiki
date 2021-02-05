@@ -12,7 +12,7 @@
 * `GET/api/pictures/:id` - return picture
 * `POST/api/pictures` - creates a picture post
 * `PATCH/api/pictures/:id` - edit a picture post
-* `DELETE/api/chirps/:id` - delete a picture
+* `DELETE/api/pictures/:id` - delete a picture
 ### `galleries`
 * `GET/api/galleries` - get galleries
 * `GET/api/galleries/:id` - return gallery
