@@ -1,3 +1,9 @@
+588px is a social media platform that allows users to share their photos with the world!
+<br/>
+Give your photos a geo tag and keywords to increase exposure to other users and increase your pulse. 
+<br/>
+Build your professional photography portfolio with us and track your progress with our data insights.
+<br/>
 # 1. Hosting on Heroku
 
 # 2. New account creation, login (2 days)
@@ -8,6 +14,7 @@
 # 3. Post Pictures (3 days)
 * Allow registered users to make posts
 * Provide options for editing/deleting posts
+* Pictures can (but not required) belong to a gallery created by the user
 
 # 4. Follows (2 days)
 * Allow users to follow/unfollow other users
