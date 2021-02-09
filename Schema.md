@@ -14,6 +14,7 @@
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
 | `location` | string | not null |
+| `caption` | string | |
 | `uploader_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
