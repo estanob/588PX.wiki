@@ -20,6 +20,7 @@
 | `updated_at` | datetime | not null |
 * `uploader_id` references `users`
 * index on `uploader_id`
+* `caption` is not required for all pictures
 
 ## `galleries`
 | column name | data type | details |
