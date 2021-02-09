@@ -33,9 +33,9 @@
 ## `pictures_to_galleries`
 | column name | data type | details |
 |---|---|---|
-| id | integer | not null, primary key |
-| picture_id | integer | not null, indexed, foreign_key |
-| gallery_id | integer | not null, indexed, foreign_key |
+| `id` | integer | not null, primary key |
+| `picture_id` | integer | not null, indexed, foreign_key |
+| `gallery_id` | integer | not null, indexed, foreign_key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `picture_id` references `pictures`
