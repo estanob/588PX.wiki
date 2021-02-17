@@ -89,7 +89,7 @@
       }
     }
   },
-  picturesInGalleries: {
+  picturesToGalleries: {
     1: {
       id: 1,
       photoId: 1,
