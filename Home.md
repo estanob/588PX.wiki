@@ -1,7 +1,7 @@
-Welcome to the 588px wiki!
+Welcome to the 588PX wiki!
 <br/>
-# 588px Design Documents
-[588px Live](https://five88px.herokuapp.com/#/)
+# 588PX Design Documents
+[588PX Live](https://five88px.herokuapp.com/#/)
 
 *  [MVP List](https://github.com/estanob/fsp/wiki/MVP-List)
 *  [Schema](https://github.com/estanob/fsp/wiki/Schema)
