@@ -19,9 +19,9 @@
 * `POST/api/galleries` - creates a gallery
 * `PATCH/api/galleries/:id` - edit gallery
 * `DELETE/api/galleries/:id` - delete a gallery
-### `likes`
-* `POST/api/likes` - like a picture
-* `DELETE/api/likes/:id` - unlike a picture
+### `pictures_to_galleries`
+* `POST/api/pictures_to_galleries` - create a picture to gallery relation (add a picture to a gallery)
+* `DELETE/api/pictures_to_galleries/:id` - delete a picture to gallery relation (remove a picture from a gallery)
 ### `follows`
 * `POST/api/follows` - follow another user
 * `DELETE/api/follows/:id` - unfollow a user
