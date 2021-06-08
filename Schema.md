@@ -53,5 +53,5 @@
 | `followee_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `follower_id` and `followee_id` refer to `users`
-* index on `follower_id` and `followee_id`
+* `user_id` and `followee_id` refer to `users`
+* index on `user_id` and `followee_id`
