@@ -143,31 +143,14 @@
       followeeId: 102
     }
   },
-  likes: {
-    1: {
-      id: 1,
-      likerId: 102,
-      pictureId: 3
-    },
-    2: {
-      id: 2,
-      likerId: 102,
-      pictureId: 4
-    },
-    3: {
-      id: 3,
-      likerId: 101,
-      pictureId: 2
-    }
-  },
   ui: {
     loading: true/false,
     modal: true/false
   },
   errors: {
-    session: ["Incorrect username or password", "Username has already been taken", "Password is too short (minimum is 6 characters)"]
-    photos: ["Title can't be blank"]
-    galleries: ["Title can't be blank"]
+    session: ["Incorrect username or password", "Username has already been taken", "Password is too short (minimum is 6 characters)"],
+    pictures: ["Title can't be blank", "Location can't be blank"],
+    galleries: ["Title can't be blank", "Description is too long maximum 300 characters"]
   },
   session: { currentUserId: 101 }
 }
