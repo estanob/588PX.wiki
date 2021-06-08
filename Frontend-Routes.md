@@ -1,4 +1,4 @@
-+ `/`
++ `/home`
   * `Home Page`
 + `/login`
   * `SessionForm`
@@ -7,13 +7,19 @@
 + `/feed`
   * `PictureIndex`
     * `PictureIndexItem`
-+ `/users/:userId`
++ `/p/:username`
   * `ProfileComponent`
   * `PictureIndex`
     * `PictureIndexItem`
+  * `GalleryIndex`
+    * `GalleryIndexItem`
 + `/pictures/new`
   * `PictureForm`
 + `/pictures/:pictureId`
   * `PictureShow`
 + `/pictures/:pictureId/edit`
   * `PictureForm`
++ `/galleries/new`
+  * `GalleryForm`
++ `/galleries/:galleryId`
+  * `GalleryShow`
